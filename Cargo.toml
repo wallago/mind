@@ -49,7 +49,7 @@ subtle = "2.6.1"
 
 [dev-dependencies]
 pretty_assertions = "1.4.1"
-rstest            = "0.28"
+rstest            = "0.29"
 tower             = { version = "0.5.3", features = ["util"] }
 
 [profile.dev]
